@@ -25,5 +25,3 @@ Automated a Linux application environment with service management, Nginx configu
 ## 📚 Detailed Project Notes
 
 Below, I document each project's implementation, technologies practiced, challenges, and lessons learned.
-
-*Continue with the existing detailed Ansible section and learning roadmap here.*
